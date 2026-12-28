@@ -29,9 +29,6 @@ nav = [
 extra_css = ["stylesheets/extra.css"]
 language = "ru"
 
-[project.theme.icon]
-logo = "lucide/layers"
-
 [project.theme.font]
 text = "Inter"
 code = "JetBrains Mono"
