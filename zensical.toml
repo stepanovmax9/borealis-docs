@@ -1,0 +1,45 @@
+[project]
+site_name = "Borealis docs"
+site_url = "https://stepanovmax9.github.io/borealis-docs/"
+
+nav = [
+  { "Главная" = "index.md" },
+  { "Описание" = "01-main/01-description.md" },
+  { "Источники и ссылки" = "01-main/02-links.md" },
+  { "Запуск и управление" = [
+    { "Запуск ядра" = "02-launch-and-settings/01-launch.md" },
+    { "Настройка ядра" = "02-launch-and-settings/02-settings.md" },
+  ] },
+  { "Хосты и кластеры" = [
+    { "Хосты и кластеры" = "03-hosts-and-clusters/01-hosts-and-clusters.md" },
+    { "Данные хостов и кластеров" = "03-hosts-and-clusters/02-hosts-and-clusters-data.md" },
+    { "Управление данными хостов и кластеров" = "03-hosts-and-clusters/03-hosts-and-clusters-data-control.md" },
+  ] },
+  { "Соединения с хостами" = [
+    { "Соединения с хостами" = "04-connections/01-connections.md" },
+    { "Установление соединения" = "04-connections/02-connecting-host.md" },
+    { "Разрыв соединения" = "04-connections/03-disconnecting-host.md" },
+  ] },
+  { "Выполнение команд" = [
+    { "Выполнение команд" = "05-executions/01-executions.md" },
+  ] },
+]
+
+[project.theme]
+extra_css = ["stylesheets/extra.css"]
+language = "ru"
+
+[project.theme.icon]
+logo = "lucide/layers"
+
+[project.theme.font]
+text = "Inter"
+code = "JetBrains Mono"
+
+[project.theme.palette]
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+
+[project.extra]
+generator = false
