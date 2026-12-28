@@ -1,5 +1,5 @@
 [project]
-site_name = "Borealis docs"
+site_name = "Borealis"
 site_url = "https://stepanovmax9.github.io/borealis-docs/"
 
 nav = [
