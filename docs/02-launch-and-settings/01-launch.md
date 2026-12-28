@@ -10,7 +10,7 @@
 Для запуска ядра воспользуйтесь следующей командой:
 
 ```
-/path/to/executable/borealis --config /path/to/config/config.json
+/path/to/executable/borealis-<версия> --config /path/to/config/config.json
 ```
 
 Параметр `config` указывает путь к конфигурационному файлу ядра.
